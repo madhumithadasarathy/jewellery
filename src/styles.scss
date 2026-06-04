@@ -96,6 +96,7 @@ body {
   scroll-behavior: initial;
   color: $text;
   width: 100vw;
+  background-color: $salmon;
   &::-webkit-scrollbar {
     display: none;
   }
