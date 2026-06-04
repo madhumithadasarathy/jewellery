@@ -96,10 +96,18 @@ body {
   scroll-behavior: initial;
   color: $text;
   width: 100vw;
-  background-color: $salmon;
+  background-color: $gold;
   &::-webkit-scrollbar {
     display: none;
   }
+}
+
+body.light-theme {
+  background-color: $gold;
+}
+
+body.dark-theme {
+  background-color: $zinc-dark;
 }
 
 // html {

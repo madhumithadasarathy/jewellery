@@ -460,7 +460,9 @@ async function setupViewer(){
             camView3.classList.add('night--mode--filter')
             exitContainer.classList.add('night--mode--filter')
             footerMenu.classList.add('night--mode--filter')
-            viewer.setBackground(new Color(0x22052f).convertSRGBToLinear())
+            document.body.classList.remove('light-theme')
+            document.body.classList.add('dark-theme')
+            viewer.setBackground(new Color('#151517').convertSRGBToLinear())
             nightMode = true
         } else{
             header.classList.remove('night--mode--filter')
@@ -469,7 +471,9 @@ async function setupViewer(){
             camView3.classList.remove('night--mode--filter')
             exitContainer.classList.remove('night--mode--filter')
             footerMenu.classList.remove('night--mode--filter')
-            viewer.setBackground(new Color('#EEB7B5').convertSRGBToLinear())
+            document.body.classList.remove('dark-theme')
+            document.body.classList.add('light-theme')
+            viewer.setBackground(new Color('#d4af37').convertSRGBToLinear())
             nightMode = false
         }
     }
